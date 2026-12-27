@@ -1,0 +1,76 @@
+{
+  "id": "https://mucahitcolbeyi-afk.github.io/hakimlik-/index.html",
+  "name": "Hakimlik Sınavı Akıllı Takip & Gemini AI",
+  "short_name": "Hakimlik Takip",
+  "description": "Mevzuat Denetimli Gemini AI Soru Üretici, Sıfır Hata Kasası, Aralıklı Tekrar ve Bilimsel Öğrenme Stüdyosu",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#060a14",
+  "theme_color": "#060a14",
+  "categories": [
+    "education",
+    "books",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "./logo-v2-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-v2-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./logo-v2-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./logo-v2-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "AI Soru Üret",
+      "short_name": "AI Üret",
+      "description": "Gemini AI ile mevzuata dayalı özgün soru üret",
+      "url": "./index.html#ai-uret",
+      "icons": [
+        {
+          "src": "./logo-v2-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Akıllı Tekrar",
+      "short_name": "Tekrar Et",
+      "description": "Vadesi gelen hatalı soruları tekrar çöz",
+      "url": "./index.html#akilli-tekrar",
+      "icons": [
+        {
+          "src": "./logo-v2-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
